@@ -1,0 +1,8 @@
+# env files
+.env
+
+# node modules
+node_modules/
+
+# optional (all env variants)
+.env.*
